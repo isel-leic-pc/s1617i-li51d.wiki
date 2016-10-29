@@ -18,9 +18,9 @@
 * S06 - 24/10
 * S07 - 31/10
 * S08 - 7/11
+* S09 - 14/11
   * Publish second question set
   * Deliver first question set
-* S09 - 14/11
 * S10 - 21/11
 * S11 - 28/11
 * S12 - 5/12
